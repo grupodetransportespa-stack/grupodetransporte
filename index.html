@@ -3,19 +3,59 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Grupo de Transporte SpA - Logística Primera y Última Milla</title>
+<title>Grupo de Transporte SpA | Primera y última milla en toda la Región Metropolitana</title>
+<meta name="description" content="Grupo de Transporte (GDT): primera y última milla, logística e-commerce y transporte general en toda la Región Metropolitana. Furgones Peugeot Partner y Rifter 2025. Cotiza en menos de 24 horas.">
+<link rel="canonical" href="https://grupodetransporte.cl/">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:title" content="Grupo de Transporte - Logística que avanza">
-<meta property="og:description" content="Tu empresa crece con nosotros Primera y ultima milla">
-<meta property="og:image" content="https://grupodetransporte.vercel.app/cyber-day-wsp.png">
-<meta property="og:url" content="https://grupodetransporte.cl">
+<meta property="og:description" content="Primera y última milla, e-commerce y transporte general en toda la Región Metropolitana. Cotiza en menos de 24 horas.">
+<meta property="og:image" content="https://grupodetransporte.cl/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://grupodetransporte.cl/">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://grupodetransporte.vercel.app/logo-gdt.png">
+<meta name="twitter:image" content="https://grupodetransporte.cl/og-image.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Grupo de Transporte SpA",
+  "alternateName": "GDT",
+  "description": "Primera y última milla, logística e-commerce y transporte general en la Región Metropolitana.",
+  "url": "https://grupodetransporte.cl/",
+  "logo": "https://grupodetransporte.cl/logo-gdt.png",
+  "image": "https://grupodetransporte.cl/og-image.jpg",
+  "telephone": "+56938762271",
+  "email": "grupodetransportespa@gmail.com",
+  "address": {"@type": "PostalAddress", "streetAddress": "Los Militares 4611", "addressLocality": "Las Condes", "addressRegion": "Región Metropolitana", "addressCountry": "CL"},
+  "areaServed": {"@type": "AdministrativeArea", "name": "Región Metropolitana de Santiago"},
+  "sameAs": ["https://www.instagram.com/grupodetansporte.cl/"]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,600;0,800;1,800&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
 body{font-family:'Montserrat','Helvetica Neue',sans-serif;color:#ECE6D8;background:#000;line-height:1.6}
+img{max-width:100%}
+h1,h2,h3{overflow-wrap:break-word}
+.brand-name{margin:0;font-size:20px;font-weight:800;color:#E2B54A;font-family:'Saira',sans-serif;letter-spacing:0.03em;line-height:1}
+.brand-tag{margin:0;font-size:10px;font-weight:600;color:#B8B0A0;letter-spacing:0.08em;text-transform:uppercase;line-height:1}
+.flota-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.flota-card{background:#0F0D09;border:1px solid #3A3020;border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.flota-card svg{width:64px;height:40px;color:#E2B54A}
+.flota-card .tag{font-size:13px;color:#E2B54A;font-weight:600;letter-spacing:0.08em;text-transform:uppercase}
+.form-msg{display:none;padding:14px 16px;border-radius:10px;font-size:15px;line-height:1.5}
+.form-msg.ok{display:block;background:#0F2A17;border:1px solid #25D366;color:#CFF5DC}
+.form-msg.err{display:block;background:#2A0F0F;border:1px solid #D95B5B;color:#F5CFCF}
+.honey{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+button:disabled{opacity:0.6;cursor:wait}
 a{color:#E2B54A;text-decoration:none}a:hover{color:#F3D27A}
 header{background:#000;position:sticky;top:0;z-index:40;border-bottom:2px solid #E2B54A}
 .header-banner{background:#000;border-bottom:1px solid #2A2418;padding:12px 24px}
@@ -138,8 +178,15 @@ footer img{width:100%;max-width:400px;height:auto}
   .slider-image img{max-height:100px}
   .grid-4,.grid-3{grid-template-columns:1fr}
   
-  .step-num{font-size:60px !important}
-  .step-title{font-size:48px !important}
+  .step-num{font-size:52px !important}
+  .step-title{font-size:38px !important}
+  .brand-logo{height:52px !important}
+  .brand-name{font-size:16px}
+  .brand-tag{font-size:9px}
+  .nav-mobile{top:100%}
+  .slider-container-full{padding:32px 16px}
+  .contacto-right{padding:22px}
+  .badge{padding:8px 14px;font-size:15px}
   .inicio-buttons{justify-content:center !important}
   #inicio .text h1{max-width:100%;width:100%;text-align:left}
   #inicio{padding:56px 0 40px !important}
@@ -164,11 +211,14 @@ footer img{width:100%;max-width:400px;height:auto}
   p{font-size:16px;line-height:1.7}
   .slider-image{min-height:100px}
   .slider-image img{max-height:80px}
-  .nav-mobile{top:70px;padding:18px}
+  .nav-mobile{padding:18px}
   .nav-mobile a{font-size:14px}
   
-  .step-num{font-size:48px !important}
-  .step-title{font-size:40px !important}
+  .step-num{font-size:42px !important}
+  .step-title{font-size:30px !important}
+  .brand-logo{height:44px !important}
+  .brand-name{font-size:14px}
+  .header-banner{padding:10px 14px}
   .inicio-buttons{justify-content:center !important}
   #inicio .text h1{max-width:100%;width:100%;text-align:left}
   #inicio{padding:48px 0 32px !important}
@@ -181,11 +231,11 @@ footer img{width:100%;max-width:400px;height:auto}
 <header>
 <div class="header-banner">
 <div class="banner-content">
-<a href="#inicio" style="display:flex;align-items:center;gap:12px;flex-shrink:0">
-<img src="logo-gdt.png" alt="GDT Logo" style="height:70px;width:auto">
-<div style="display:flex;flex-direction:column;gap:1px;flex-shrink:0">
-<h1 style="margin:0;font-size:20px;font-weight:800;color:#E2B54A;font-family:'Saira',sans-serif;letter-spacing:0.03em;line-height:1">GRUPO DE TRANSPORTE</h1>
-<p style="margin:0;font-size:10px;font-weight:600;color:#B8B0A0;letter-spacing:0.08em;text-transform:uppercase;line-height:1">Logística que avanza</p>
+<a href="#inicio" style="display:flex;align-items:center;gap:12px;min-width:0">
+<img src="logo-gdt.png" alt="Grupo de Transporte SpA" class="brand-logo" width="70" height="70" style="height:70px;width:auto">
+<div style="display:flex;flex-direction:column;gap:1px;min-width:0">
+<div class="brand-name">GRUPO DE TRANSPORTE</div>
+<p class="brand-tag">Logística que avanza</p>
 </div>
 </a>
 
@@ -193,11 +243,12 @@ footer img{width:100%;max-width:400px;height:auto}
 <a href="#por-que-nosotros" style="font-size:12px;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;color:#ECE6D8">Por qué nosotros</a>
 <a href="#clientes" style="font-size:12px;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;color:#ECE6D8">Clientes</a>
 <a href="#servicios" style="font-size:12px;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;color:#ECE6D8">Servicios</a>
+<a href="#flota" style="font-size:12px;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;color:#ECE6D8">Flota</a>
 <a href="#trabaja-aqui" style="font-size:12px;font-weight:500;letter-spacing:0.05em;text-transform:uppercase;color:#ECE6D8">Trabaja aquí</a>
 <a href="#contacto" class="btn-primary" style="padding:10px 18px;font-size:12px">Cotizar</a>
 </nav>
 
-<button class="hamburger" id="menuToggle">
+<button class="hamburger" id="menuToggle" aria-label="Abrir menú" style="width:auto;flex-shrink:0">
 <span></span>
 <span></span>
 <span></span>
@@ -209,7 +260,9 @@ footer img{width:100%;max-width:400px;height:auto}
 <a href="#por-que-nosotros">Por qué nosotros</a>
 <a href="#clientes">Clientes</a>
 <a href="#servicios">Servicios</a>
+<a href="#flota">Flota</a>
 <a href="#trabaja-aqui">Trabaja aquí</a>
+<a href="https://www.instagram.com/grupodetansporte.cl/" target="_blank" rel="noopener">Instagram</a>
 <a href="#contacto" class="btn-primary">Cotizar</a>
 </nav>
 </header>
@@ -218,9 +271,9 @@ footer img{width:100%;max-width:400px;height:auto}
 <div class="container">
 <div class="content">
 <div class="text">
-<p style="margin:0 0 12px;font-size:13px;font-weight:700;letter-spacing:0.24em;text-transform:uppercase;color:#E2B54A">Primera y última milla</p>
+<p style="margin:0 0 12px;font-size:13px;font-weight:700;letter-spacing:0.24em;text-transform:uppercase;color:#E2B54A">Primera y última milla · Transporte general</p>
 <h1>Tu negocio crece <span style="color:#E2B54A">con nosotros</span></h1>
-<p style="margin:18px 0 0;font-size:18px;color:#CFC8B8;line-height:1.7">La experiencia que quieres para tu cliente, entregas sobre el 98% de efectividad.</p>
+<p style="margin:18px 0 0;font-size:18px;color:#CFC8B8;line-height:1.7">La experiencia que quieres para tu cliente, entregas sobre el 98% de efectividad en toda la Región Metropolitana.</p>
 <div class="inicio-buttons" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:32px">
 <a href="#contacto" class="btn-primary">Solicitar cotización</a>
 <a href="#servicios" class="btn-secondary">Ver servicios</a>
@@ -230,15 +283,16 @@ footer img{width:100%;max-width:400px;height:auto}
 <div class="cyber-slider">
 <div class="cyber-slides">
 <div class="cyber-slide active">
-<img src="cyber-day-wsp.png" alt="Cyber Day - Inicio" style="width:100%;border-radius:14px;border:1px solid #3A3020">
+<img src="cyber-day-wsp.jpg" alt="Flota de GDT preparada para alta demanda" width="800" height="999" style="width:100%;height:auto;border-radius:14px;border:1px solid #3A3020">
 </div>
 <div class="cyber-slide">
-<img src="cyber-day-avalancha.png" alt="Cyber Day - Avalancha" style="width:100%;border-radius:14px;border:1px solid #3A3020">
+<img src="cyber-day-avalancha.jpg" alt="GDT: alta capacidad de despacho" width="900" height="1124" loading="lazy" style="width:100%;height:auto;border-radius:14px;border:1px solid #3A3020">
 </div>
 </div>
 <div class="cyber-dots">
 <span class="cyber-dot active" onclick="currentCyberSlide(1)"></span>
 <span class="cyber-dot" onclick="currentCyberSlide(2)"></span>
+</div>
 </div>
 </div>
 </div>
@@ -277,6 +331,7 @@ footer img{width:100%;max-width:400px;height:auto}
 <div class="kpi-circle"></div>
 <p class="kpi-label">Entregas exitosas cada mes</p>
 </div>
+</div>
 </section>
 
 <section id="clientes" style="padding:88px 0">
@@ -287,7 +342,7 @@ footer img{width:100%;max-width:400px;height:auto}
 </div>
 <div class="slider-container-full">
 <div class="slider-image-full">
-<img id="sliderImg" src="logo-chilexpress.png" alt="Cliente" style="max-height:140px;max-width:90%;object-fit:contain;transition:opacity 0.8s ease">
+<img id="sliderImg" src="logo-chilexpress.png" alt="Chilexpress" style="max-height:140px;max-width:90%;object-fit:contain;transition:opacity 0.8s ease">
 </div>
 <div style="text-align:center;padding:32px 24px">
 <div style="display:flex;gap:10px;justify-content:center;margin-bottom:20px">
@@ -321,6 +376,32 @@ footer img{width:100%;max-width:400px;height:auto}
 <div style="font-size:40px">🛒</div>
 <h3>Logística e-commerce</h3>
 <p style="margin:0;color:#B8B0A0;font-size:15px">Retiros y despachos programados, adaptados a tu volumen de pedidos.</p>
+</div>
+<div class="card">
+<div style="font-size:40px">🚐</div>
+<h3>Transporte general</h3>
+<p style="margin:0;color:#B8B0A0;font-size:15px">Traslado de carga, mercadería y encargos para empresas y particulares, con furgón y conductor.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="flota">
+<div class="container">
+<h2>Nuestra flota</h2>
+<p style="margin:12px 0 40px;font-size:18px;color:#CFC8B8;max-width:640px">Furgones propios, limpios y en regla, listos para tu operación diaria o para envíos puntuales.</p>
+<div class="flota-grid">
+<div class="flota-card">
+<svg viewBox="0 0 64 40" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M4 30V10a4 4 0 0 1 4-4h30l12 10h6a4 4 0 0 1 4 4v10"/><path d="M38 6v10h12"/><circle cx="16" cy="31" r="5"/><circle cx="48" cy="31" r="5"/><path d="M21 31h22M2 31h9M53 31h9"/></svg>
+<span class="tag">Furgón compacto</span>
+<h3 style="margin:0">Peugeot Partner</h3>
+<p style="margin:0;color:#B8B0A0;font-size:15px">Ágil en ciudad y con buen espacio de carga. Ideal para rutas de última milla y e-commerce.</p>
+</div>
+<div class="flota-card">
+<svg viewBox="0 0 64 40" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M4 30V10a4 4 0 0 1 4-4h30l12 10h6a4 4 0 0 1 4 4v10"/><path d="M38 6v10h12"/><circle cx="16" cy="31" r="5"/><circle cx="48" cy="31" r="5"/><path d="M21 31h22M2 31h9M53 31h9"/></svg>
+<span class="tag">Modelo 2025</span>
+<h3 style="margin:0">Peugeot Rifter 2025</h3>
+<p style="margin:0;color:#B8B0A0;font-size:15px">Vehículo nuevo, cómodo y confiable. Para retiros, despachos programados y transporte general.</p>
 </div>
 </div>
 </div>
@@ -400,8 +481,12 @@ footer img{width:100%;max-width:400px;height:auto}
 <section id="formulario-chofer">
 <div class="form-container">
 <h2>Postula como chofer</h2>
-<p style="margin:0 0 40px;font-size:17px;color:#CFC8B8">Completa el formulario y envía tu CV. Te responderemos a la brevedad.</p>
-<form id="formChofer">
+<p style="margin:0 0 40px;font-size:17px;color:#CFC8B8">Completa el formulario y te contactaremos a la brevedad.</p>
+<form id="formChofer" novalidate>
+<input type="hidden" name="_subject" value="Nueva postulación de chofer - grupodetransporte.cl">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="Formulario" value="Postulación de chofer">
+<div class="honey" aria-hidden="true"><input type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
 <label>Nombre completo<input type="text" required name="nombre"></label>
 <label>Teléfono<input type="tel" required name="telefono"></label>
 <label>Correo electrónico<input type="email" required name="email"></label>
@@ -418,7 +503,12 @@ footer img{width:100%;max-width:400px;height:auto}
 <option value="La Reina">La Reina</option>
 <option value="Peñalolén">Peñalolén</option>
 <option value="Maipú">Maipú</option>
-<option value="Otra">Otra</option>
+<option value="Puente Alto">Puente Alto</option>
+<option value="La Florida">La Florida</option>
+<option value="San Bernardo">San Bernardo</option>
+<option value="Pudahuel">Pudahuel</option>
+<option value="Quilicura">Quilicura</option>
+<option value="Otra comuna de la RM">Otra comuna de la RM</option>
 </select></label>
 <label>Licencia de conducir disponible
 <select required name="licencia">
@@ -445,7 +535,8 @@ footer img{width:100%;max-width:400px;height:auto}
 </select></label>
 <label>Años de experiencia como chofer<input type="number" min="0" max="60" name="experiencia" placeholder="Ej: 3"></label>
 <label>Experiencia adicional o comentarios<textarea name="comentarios" rows="3" placeholder="Cuéntanos sobre ti..."></textarea></label>
-<button type="button" onclick="enviarPostulacion()">Enviar postulación</button>
+<button type="submit">Enviar postulación</button>
+<div class="form-msg" role="status" aria-live="polite"></div>
 </form>
 </div>
 </section>
@@ -455,12 +546,16 @@ footer img{width:100%;max-width:400px;height:auto}
 <div class="cobertura-content">
 <div class="cobertura-left">
 <h2>Cobertura</h2>
-<p style="margin:12px 0 0;font-size:18px;color:#CFC8B8">Operamos en la Región Metropolitana. Si tu destino no aparece, escríbenos y lo evaluamos.</p>
+<p style="margin:12px 0 0;font-size:18px;color:#CFC8B8">Cubrimos toda la Región Metropolitana, desde nuestra base en Las Condes. ¿Necesitas un envío fuera de la RM? Escríbenos y lo evaluamos.</p>
 </div>
 <div class="cobertura-badges">
-<div class="badge">Región Metropolitana</div>
-<div class="badge">Las Condes</div>
-<div class="badge">Consulta otros sectores</div>
+<div class="badge">Toda la Región Metropolitana</div>
+<div class="badge">Santiago Centro</div>
+<div class="badge">Sector Oriente</div>
+<div class="badge">Sector Poniente</div>
+<div class="badge">Sector Norte</div>
+<div class="badge">Sector Sur</div>
+<div class="badge">Fuera de la RM: consúltanos</div>
 </div>
 </div>
 </div>
@@ -475,11 +570,14 @@ footer img{width:100%;max-width:400px;height:auto}
 <a href="tel:+56938762271" class="contact-item">
 <span>📞</span> +56 9 3876 2271
 </a>
-<a href="mailto:contacto@grupodetransporte.cl" class="contact-item">
-<span>✉️</span> contacto@grupodetransporte.cl
+<a href="mailto:grupodetransportespa@gmail.com" class="contact-item" style="word-break:break-all">
+<span>✉️</span> grupodetransportespa@gmail.com
+</a>
+<a href="https://www.instagram.com/grupodetansporte.cl/" target="_blank" rel="noopener" class="contact-item">
+<span>📷</span> Instagram @grupodetansporte.cl
 </a>
 <a href="https://www.google.com/maps/search/?api=1&query=Los+Militares+4611+Las+Condes+Chile" class="contact-item">
-<span>📍</span> Los Militares 4611, Las Condes, Chile
+<span>📍</span> Los Militares 4611, Las Condes. Cobertura en toda la RM
 </a>
 <div style="margin-top:24px">
 <a href="https://wa.me/56938762271?text=Hola%20Grupo%20de%20Transporte%2C%20quisiera%20conocer%20m%C3%A1s%20sobre%20sus%20servicios%20de%20log%C3%ADstica" target="_blank" rel="noopener noreferrer" class="whatsapp-btn">
@@ -540,28 +638,35 @@ Escribir por WhatsApp
 }
 </style>
 </div>
-<div class="contacto-right">
-<label>Nombre o empresa<input type="text"></label>
-<label>Teléfono o correo<input type="text"></label>
+<form class="contacto-right" id="formCotiza" novalidate>
+<input type="hidden" name="_subject" value="Nueva cotización desde grupodetransporte.cl">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="Formulario" value="Cotización">
+<div class="honey" aria-hidden="true"><input type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
+<label>Nombre o empresa<input type="text" name="nombre" required></label>
+<label>Teléfono o correo<input type="text" name="contacto" required></label>
 <label>Servicio
-<select>
+<select name="servicio">
 <option>Primera milla</option>
 <option>Última milla</option>
-<option>Ambos</option>
+<option>Primera y última milla</option>
 <option>E-commerce</option>
+<option>Transporte general</option>
 </select></label>
-<label>¿Qué necesitas mover?<textarea rows="4"></textarea></label>
-<button onclick="alert('Gracias por tu consulta. Nos contactaremos pronto.')">Enviar solicitud</button>
-</div>
+<label>¿Qué necesitas mover?<textarea rows="4" name="detalle" required placeholder="Ej: 40 paquetes diarios desde Quilicura a distintas comunas de la RM"></textarea></label>
+<button type="submit">Enviar solicitud</button>
+<div class="form-msg" role="status" aria-live="polite"></div>
+</form>
 </div>
 </div>
 </section>
 
 <footer>
 <div style="text-align:center">
-<img src="logo-gdt.png" alt="GDT Logo" style="max-width:400px;height:auto">
+<img src="logo-gdt.png" alt="Grupo de Transporte SpA" loading="lazy" width="400" height="400" style="max-width:min(400px,80vw);height:auto">
 </div>
-<p class="footer-text">© 2026 Grupo de Transporte SpA • Logística que avanza</p>
+<p class="footer-text"><a href="https://www.instagram.com/grupodetansporte.cl/" target="_blank" rel="noopener">Instagram</a> · <a href="https://wa.me/56938762271" target="_blank" rel="noopener">WhatsApp +56 9 3876 2271</a> · <a href="mailto:grupodetransportespa@gmail.com">grupodetransportespa@gmail.com</a></p>
+<p class="footer-text">© 2026 Grupo de Transporte SpA • Primera y última milla y transporte general en toda la Región Metropolitana</p>
 </footer>
 
 <!-- Botón flotante de WhatsApp - Neon Moderno -->
@@ -731,8 +836,8 @@ function updateSlide() {
   currentSlide = (currentSlide + 1) % logos.length;
 }
 
-// Cambiar logo cada 5 segundos
-setInterval(updateSlide, 1000);
+// Cambiar logo cada 2,5 segundos
+setInterval(updateSlide, 2500);
 
 // Menú hamburguesa
 const menuToggle = document.getElementById('menuToggle');
@@ -759,29 +864,55 @@ document.getElementById('vehiculo_select').addEventListener('change', function()
   }
 });
 
-function enviarPostulacion() {
-  const form = document.getElementById('formChofer');
-  const nombre = form.querySelector('input[name="nombre"]').value;
-  const telefono = form.querySelector('input[name="telefono"]').value;
-  const email = form.querySelector('input[name="email"]').value;
-  const comuna = form.querySelector('select[name="comuna"]').value;
-  const licencia = form.querySelector('select[name="licencia"]').value;
-  const vehiculoPropio = form.querySelector('select[name="vehiculo_propio"]').value;
-  const tipoVehiculo = form.querySelector('select[name="tipo_vehiculo"]') ? form.querySelector('select[name="tipo_vehiculo"]').value : '';
-  const experiencia = form.querySelector('input[name="experiencia"]').value;
-  const comentarios = form.querySelector('textarea[name="comentarios"]').value;
+// ENVÍO DE FORMULARIOS (FormSubmit: llega directo al correo, sin servidor propio)
+const FORM_EMAIL = 'grupodetransportespa@gmail.com';
+const FORM_ENDPOINT = 'https://formsubmit.co/ajax/' + FORM_EMAIL;
 
-  if (!nombre || !telefono || !email || !comuna || !licencia) {
-    alert('Por favor completa todos los campos requeridos.');
-    return;
-  }
-
-  const asunto = `Postulación Chofer - ${comuna} - Licencia ${licencia}`;
-  const cuerpo = `Nombre: ${nombre}%0ATeléfono: ${telefono}%0ACorreo: ${email}%0AComuna: ${comuna}%0ALicencia: ${licencia}%0A¿Vehículo propio?: ${vehiculoPropio}${tipoVehiculo ? `%0ATipo de vehículo: ${tipoVehiculo}` : ''}%0AExperiencia: ${experiencia} años%0AComentarios: ${comentarios}`;
-
-  const mailtoLink = `mailto:contacto@grupodetransporte.cl?subject=${encodeURIComponent(asunto)}&body=${cuerpo}`;
-  window.location.href = mailtoLink;
+function conectarFormulario(form, mensajeOk) {
+  const msg = form.querySelector('.form-msg');
+  const btn = form.querySelector('button[type="submit"]');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    msg.className = 'form-msg';
+    const faltantes = [...form.querySelectorAll('[required]')].filter(el => !el.value.trim());
+    if (faltantes.length) {
+      msg.textContent = 'Por favor completa los campos obligatorios.';
+      msg.className = 'form-msg err';
+      faltantes[0].focus();
+      return;
+    }
+    const correo = form.querySelector('input[type="email"]');
+    if (correo && !correo.checkValidity()) {
+      msg.textContent = 'Revisa que el correo esté bien escrito.';
+      msg.className = 'form-msg err';
+      correo.focus();
+      return;
+    }
+    const textoBtn = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = 'Enviando...';
+    try {
+      const datos = Object.fromEntries(new FormData(form));
+      const resp = await fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(datos) });
+      const json = await resp.json().catch(() => ({}));
+      if (!resp.ok || json.success === 'false' || json.success === false) throw new Error(json.message || 'Error');
+      form.reset();
+      const tipo = document.getElementById('tipo_vehiculo_label');
+      if (tipo) tipo.style.display = 'none';
+      msg.textContent = mensajeOk;
+      msg.className = 'form-msg ok';
+    } catch (err) {
+      msg.innerHTML = 'No pudimos enviar el formulario. Escríbenos por <a href="https://wa.me/56938762271" target="_blank" rel="noopener">WhatsApp al +56 9 3876 2271</a>.';
+      msg.className = 'form-msg err';
+    } finally {
+      btn.disabled = false;
+      btn.textContent = textoBtn;
+    }
+  });
 }
+
+conectarFormulario(document.getElementById('formCotiza'), '¡Gracias! Recibimos tu solicitud y te enviaremos la cotización en menos de 24 horas.');
+conectarFormulario(document.getElementById('formChofer'), '¡Gracias por postular! Revisaremos tus datos y te contactaremos pronto.');
 
 // Slider Automático Cyber Day
 let cyberSlideIndex = 1;
